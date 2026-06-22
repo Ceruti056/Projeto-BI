@@ -476,8 +476,3 @@ Para volumes de 5M+ linhas, `COPY` é ordens de magnitude mais rápido por usar 
 ## Contato
 
 Projeto acadêmico — FAESA, Ciência da Computação, 2026/1.
-#   P r o j e t o - B I - D a t a W a r e h o u s e 
- 
- #   P r o j e t o - B I - D a t a W a r e h o u s e 
- 
- 
